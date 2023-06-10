@@ -12,7 +12,7 @@ We wanted to know how to use find and replace to improve field names in one of t
 
 ChatGPT answered with the regex
 
-`p2(?![N])`
+`p2(?![N])` (`p2(?!N)` also works and is simpler?)
 
 And the explanation:
 - p2 matches the characters "p2" literally.
