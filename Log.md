@@ -3,7 +3,7 @@
 
 🍅
 
-Tennis Refactoring, Java and JUnit
+## Tennis Refactoring, Java and JUnit
 
 What we learned:
 We wanted to know how to use find and replace to improve field names in one of the classes. We wanted a regex to pick out the original names and asked ChatGPT:
