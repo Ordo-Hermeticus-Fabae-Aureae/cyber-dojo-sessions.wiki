@@ -1,6 +1,8 @@
 
 # 10th June 2023
 
+🍅
+
 Tennis Refactoring, Java and JUnit
 
 What we learned:
